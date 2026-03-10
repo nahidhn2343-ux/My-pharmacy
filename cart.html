@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pharmacy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <section id = "header">
+        <a href="#"><img src="img/my logo-2.png"class="logo"alt=""></a>
+        <input type="text" id="search-input" placeholder="Search products...">
+
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="prescription.html">Prescription</a></li>
+                <li><a  href="wasfaty.html">Wasfaty</a></li>
+                <li><a href="returns.html">Returns</a></li>
+                <li id="lg-bag"><a class="active" href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+                <a href="#" id="close"><i class="far fa-timess"></i></a>
+    
+
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+            
+        </div>
+
+        
+    </section>
+<section id="cart" class="section-p1">
+    <table width="100%">
+        <thead>
+            <tr>
+                <td>Remove</td>
+                <td>Image</td>
+                <td>product</td>
+                <td>price</td>
+                <td>Quantity</td>
+                <td>Subtotal</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><a href=""><i class="far fa-times-circle"></a></i></td>
+                <td><img src="img/bioderma atoderm.jpeg" alt=""></td>
+                <td>Bioderma Atoderm Crème  Ultra + Atoderm Gel <br> Douche Pack Singapore</td>
+                <td>$47.56</td>
+                <td><input type="number" value="1"></td>
+                <td>$47.56</td>
+
+            </tr>
+
+            <tr>
+                <td><a href=""><i class="far fa-times-circle"></a></i></td>
+                <td><img src="img/carave renewing.webp" alt=""></td>
+                <td>Carave renewing Cleanser For Rough & Bumpy Skin, 237ml</td>
+                <td>$35.56</td>
+                <td><input type="number" value="1"></td>
+                <td>$35.56</td>
+
+            </tr>
+
+            <tr>
+                <td><a href=""><i class="far fa-times-circle"></a></i></td>
+                <td><img src="img/vitamin B complex.webp" alt=""></td>
+                <td>Vitamin B Complex MAX | Zenement | Food Supplements</td>
+                <td>$23.65</td>
+                <td><input type="number" value="1"></td>
+                <td>$23.65</td>
+
+            </tr>
+        </tbody>
+
+    </table>
+
+</section>
+<section id="cert-add" class="section-p1">
+    <div id="coupon">
+        <h3>Appyl Coupon</h3>
+        <div><input type="text" placeholder="Enter Your Coupon">
+            <button class="normal">Apply</button>
+        </div>
+    </div>
+
+    <div id="subtptal">
+        <h3>Cart Total</h3>
+        <table>
+            <tr>
+                <td>Cart subtotal</td>
+                <td>$106.77</td>
+            </tr>
+
+            <tr>
+                <td>Shipping</td>
+                <td>free</td>
+            </tr>
+            <tr>
+                <td><strong>Total</strong></td>
+                <td><strong>$107.77</strong></td>
+            </tr>
+        </table>
+        <button class="normal">Proceed to checkout</button>
+    </div>
+
+</section>
+<footer class="section-p1">
+    <div class="col">
+        <img src="img/my logo-2.png" class="logo" alt="">
+        <h4>Contact</h4>
+        <p><strong>Address: </strong> 453 Wellington Road, Street 32, San Francisco</p>
+        <p><strong>Hours: </strong> 24/7</p>
+        <div class="follow">
+            <h4>Follow Us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy & Conditions</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sign In</a>
+        <a href="#">View Cart</a>
+        <a href="#">My Wishlist</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+
+    <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="row">
+            <img src="img/appleplay.gif" alt="">
+            <img src="img/google play.jpg" alt="">
+        </div>
+        <p>Secured Payment Gateways</p>
+        <img src="img/pay here.png" alt="">
+    </div>
+
+    <div class="copyright">
+        <p>©️ 2026, My Pharmacy - HTML CSS Ecommerce Template</p>
+    </div>
+</footer>
+    <script src="my.js"></script>
+</body>
+</html>
